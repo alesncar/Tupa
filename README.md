@@ -1,21 +1,21 @@
 # Tupã
 
-**Varredura semanal de intimações e prazos para escritório de advocacia.**
+**Varredura semanal de intimações e prazos para equipes jurídicas.**
 
-*Tupã*, na tradição tupi-guarani, é associado ao trovão: o aviso que chega antes da tempestade. O projeto faz o mesmo com a pauta do escritório: antes da semana começar, mostra o que vence, o que chegou e quem cuida de cada item.
+*Tupã*, na tradição tupi-guarani, é associado ao trovão: o aviso que chega antes da tempestade. O projeto faz o mesmo com a pauta da equipe: antes da semana começar, mostra o que vence, o que chegou e quem cuida de cada item.
 
-> Vitrine do projeto. A skill, os dados e o painel são privados. Esta página descreve o problema, a arquitetura e as decisões de projeto, sem expor dados, nomes, processos ou credenciais.
+> Vitrine do projeto. A skill e os dados são privados. Esta página descreve o problema, a arquitetura e as decisões de projeto, sem expor dados, nomes, processos ou credenciais.
 
 ---
 
 ## O problema
 
-Um escritório pequeno acompanha cerca de 150 processos em tribunais diferentes, cada um com seu sistema. A conferência era manual:
+Uma equipe jurídica acompanha processos em tribunais diferentes, cada um com seu sistema. Sem automação, a conferência é manual:
 
 - intimações e prazos espalhados em vários sistemas judiciais;
 - abrir um expediente no sistema do tribunal pode dar ciência e iniciar a contagem do prazo;
-- o controle interno era alimentado à mão;
-- os advogados não tinham uma pauta única da semana.
+- o controle interno é alimentado à mão;
+- os advogados não têm uma pauta única da semana.
 
 A pergunta que o projeto responde: **o que vence nesta semana, o que chegou de novo e quem cuida de cada item.**
 
@@ -58,14 +58,6 @@ Planilha de controle da equipe + cópia datada da semana
 ## Tecnologias
 
 Claude (skills e Claude in Chrome) · automação de navegador · Google Sheets e Google Drive · HTML
-
-## Situação
-
-| Parte | Situação |
-|---|---|
-| Implantação e treinamento da equipe | Concluídos (nov/2026) |
-| Rotina semanal | Em uso |
-| Robô de processos parados | Próxima etapa |
 
 ---
 
